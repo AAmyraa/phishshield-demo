@@ -1,0 +1,143 @@
+/* Full-screen dark overlay */
+.phishshield-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999999;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Dialog box */
+.phishshield-dialog {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px 24px 18px;
+  max-width: 420px;
+  width: 90%;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.45);
+}
+
+/* Header */
+.phishshield-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.phishshield-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: #fee2e2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: #b91c1c;
+}
+
+.phishshield-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.phishshield-subtitle {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+
+/* Description */
+.phishshield-body {
+  font-size: 13px;
+  color: #374151;
+  margin-bottom: 18px;
+}
+
+/* Buttons */
+.phishshield-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.phishshield-btn-primary {
+  width: 100%;
+  border: none;
+  padding: 10px 12px;
+  border-radius: 999px;
+  background: #111827;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.phishshield-btn-secondary {
+  width: 100%;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  padding: 9px 12px;
+  font-size: 13px;
+  background: #f9fafb;
+  cursor: pointer;
+  color: #374151;
+}
+
+.phishshield-footer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 6px;
+}
+
+/* False positive toggle */
+.phishshield-toggle-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #4b5563;
+  cursor: pointer;
+}
+
+.phishshield-toggle {
+  width: 32px;
+  height: 18px;
+  border-radius: 999px;
+  background: #e5e7eb;
+  position: relative;
+  transition: background 0.15s;
+}
+
+.phishshield-toggle-knob {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: white;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.15s;
+}
+
+.phishshield-toggle.on {
+  background: #10b981;
+}
+
+.phishshield-toggle.on .phishshield-toggle-knob {
+  transform: translateX(12px);
+}
+
+/* Small warning text */
+.phishshield-small {
+  font-size: 11px;
+  color: #9ca3af;
+  margin-top: 4px;
+}

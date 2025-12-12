@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PhishShield Settings</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <div class="settings-root">
+    <h1 class="settings-title">PhishShield Settings</h1>
+    <p class="settings-subtitle">
+      Configure how the phishing detection extension behaves.
+    </p>
+
+    <section class="settings-section">
+      <h2>Detection</h2>
+      <label class="settings-row">
+        <span>Real-time detection</span>
+        <label class="switch">
+          <input type="checkbox" id="realTimeDetection" />
+          <span class="slider"></span>
+        </label>
+      </label>
+      <p class="hint">
+        When enabled, every website you visit is scanned automatically in the background.
+      </p>
+    </section>
+
+    <section class="settings-section">
+      <h2>Alerts</h2>
+      <label class="settings-row">
+        <span>Show alerts on safe pages</span>
+        <label class="switch">
+          <input type="checkbox" id="showSafeAlerts" />
+          <span class="slider"></span>
+        </label>
+      </label>
+      <p class="hint">
+        If enabled, the extension also displays a confirmation popup when a site is considered safe.
+      </p>
+    </section>
+
+    <button id="saveBtn" class="btn-save">Save Settings</button>
+    <div id="statusMsg" class="status-msg"></div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

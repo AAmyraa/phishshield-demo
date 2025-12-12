@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>PhishShield</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-root">
+    <h1 class="popup-title">PhishShield</h1>
+    <p class="popup-subtitle">Real-time phishing protection.</p>
+
+    <!-- Status card -->
+    <div class="popup-status">
+      <div id="popup-status-label">Status: Idle</div>
+      <div id="popup-last-url" class="popup-url"></div>
+    </div>
+
+    <button id="scanBtn" class="popup-btn-primary">Scan Current Page</button>
+
+    <!-- Settings section (replaces separate options page) -->
+    <div class="popup-section">
+      <h2 class="popup-section-title">Detection Settings</h2>
+
+      <label class="setting-row">
+        <span>Real-time detection</span>
+        <label class="switch">
+          <input type="checkbox" id="realTimeDetection">
+          <span class="slider"></span>
+        </label>
+      </label>
+      <p class="setting-hint">
+        When enabled, every website you visit is scanned automatically.
+      </p>
+
+      <label class="setting-row">
+        <span>Show alerts on safe pages</span>
+        <label class="switch">
+          <input type="checkbox" id="showSafeAlerts">
+          <span class="slider"></span>
+        </label>
+      </label>
+      <p class="setting-hint">
+        If enabled, you will also see a confirmation popup when a site is considered safe.
+      </p>
+    </div>
+
+    <div id="popup-settings-status" class="settings-status"></div>
+
+    <p class="popup-footnote">
+      Uses machine learning & URL analysis.
+    </p>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

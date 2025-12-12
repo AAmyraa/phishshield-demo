@@ -1,0 +1,4 @@
+2025-12-12T10:56:27Z,http://127.0.0.1:5000/demo/phishy-login,phishing,false_positive
+2025-12-12T11:34:30+00:00Z,http://127.0.0.1:5000/demo/fake-bank-dashboard,safe,false_positive
+2025-12-12T11:36:05+00:00Z,https://www.google.com,safe,correct
+2025-12-12T11:37:56+00:00Z,http://127.0.0.1:5000/demo/safe-page,safe,false_positive
